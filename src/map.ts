@@ -25,5 +25,6 @@ export const forwardingEmailMap: ForwardingEmailMap = {
 		'thigashimotospace@gmail.com', //ToHigashimoto
 		'ichikawat1212@gmail.com', //TaIchikawa
 		'minamitorikoe@gmail.com', //MiTorikoe
+		'rx7nsxr@gmail.com', //TaEnomoto
 	],
 };
